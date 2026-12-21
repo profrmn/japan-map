@@ -13,6 +13,8 @@ const PIN_COLORS = {
   both: '#7c3aed',
   saved_ramen: '#ea580c',
   cafe: '#d97706',
+  curry: '#b45309',
+  eats: '#059669',
   shopping: '#db2777',
 };
 
@@ -22,7 +24,9 @@ const PIN_LABELS = {
   fiveam: '5AM',
   both: 'Multi',
   saved_ramen: 'Saved',
+  curry: 'Curry',
   cafe: 'Cafe',
+  eats: 'Eats',
   shopping: 'Shop',
 };
 
@@ -41,7 +45,7 @@ const RAMEN_STYLES = [
   'Stamina / Other',
 ];
 
-const CATEGORIES = ['All', 'Ramen', 'Cafes & Eats', 'Shopping'];
+const CATEGORIES = ['All', 'Ramen', 'Curry', 'Cafes', 'Eats & Izakaya', 'Shopping'];
 
 const SOURCES = [
   'All',
@@ -222,9 +226,9 @@ function categoryCounts() {
   const pool = state.shops.filter(withFiltersExceptCategory);
   return {
     All: pool.length,
-    Ramen: pool.filter((s) => s.category === 'Ramen').length,
-    'Cafes & Eats': pool.filter((s) => s.category === 'Cafes & Eats').length,
-    Shopping: pool.filter((s) => s.category === 'Shopping').length,
+    ...Object.fromEntries(
+      CATEGORIES.filter((c) => c !== 'All').map((c) => [c, pool.filter((s) => s.category === c).length])
+    ),
   };
 }
 
