@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1"
+    />
+    <meta name="theme-color" content="#1a1512" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Japan Map" />
+    <meta
+      name="description"
+      content="Interactive map of 181 ramen shops, cafes, and shops across Japan."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Japan Map — Ramen, Cafes &amp; Shops</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar" id="topbar">
+        <div class="topbar-row brand-row">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">麺</span>
+            <div class="brand-text">
+              <h1>Japan Map</h1>
+              <p>Ramen · Cafes · Shops</p>
+            </div>
+          </div>
+          <div class="view-toggle" role="tablist" aria-label="View mode">
+            <button type="button" class="view-btn is-active" data-view="map" role="tab" aria-selected="true">
+              Map
+            </button>
+            <button type="button" class="view-btn" data-view="list" role="tab" aria-selected="false">
+              List
+            </button>
+          </div>
+        </div>
+
+        <div class="topbar-row search-row">
+          <label class="search-wrap">
+            <span class="sr-only">Search places</span>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+              />
+            </svg>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search name, area, station…"
+              autocomplete="off"
+              enterkeyhint="search"
+            />
+          </label>
+          <button type="button" class="icon-btn filters-btn" id="filters-btn" aria-expanded="false">
+            Filters
+            <span class="filter-dot" id="filter-dot" hidden></span>
+          </button>
+        </div>
+
+        <div class="category-scroll" id="category-tabs" role="tablist" aria-label="Categories"></div>
+      </header>
+
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-head">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">麺</span>
+            <div class="brand-text">
+              <h1>Japan Map</h1>
+              <p>Ramen · Cafes · Shops</p>
+            </div>
+          </div>
+          <p class="result-count" id="result-count-desktop"></p>
+        </div>
+        <div class="sidebar-search">
+          <label class="search-wrap">
+            <span class="sr-only">Search places</span>
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+              />
+            </svg>
+            <input
+              id="search-desktop"
+              type="search"
+              placeholder="Search name, area, station…"
+              autocomplete="off"
+            />
+          </label>
+          <button type="button" class="icon-btn filters-btn" id="filters-btn-desktop" aria-expanded="false">
+            Filters
+            <span class="filter-dot" id="filter-dot-desktop" hidden></span>
+          </button>
+        </div>
+        <div class="category-scroll desktop-cats" id="category-tabs-desktop" role="tablist" aria-label="Categories"></div>
+        <div class="list-panel" id="list-panel-desktop"></div>
+        <div class="detail-panel" id="detail-panel-desktop" hidden></div>
+      </aside>
+
+      <main class="main" id="main">
+        <section class="map-view is-active" id="map-view" aria-label="Map">
+          <div id="map" role="application" aria-label="Japan spots map"></div>
+          <button type="button" class="locate-btn" id="locate-btn" title="Locate me" aria-label="Locate me">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M12 8c-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm8.94 3A8.994 8.994 0 0 0 13 3.06V1h-2v2.06A8.994 8.994 0 0 0 3.06 11H1v2h2.06A8.994 8.994 0 0 0 11 20.94V23h2v-2.06A8.994 8.994 0 0 0 20.94 13H23v-2h-2.06zM12 19c-3.87 0-7-3.13-7-7s3.13-7 7-7 7 3.13 7 7-3.13 7-7 7z"
+              />
+            </svg>
+          </button>
+          <div class="legend" id="legend" aria-label="Pin legend"></div>
+          <div class="map-popup-sheet" id="map-popup" hidden></div>
+        </section>
+
+        <section class="list-view" id="list-view" aria-label="List" hidden>
+          <p class="result-count mobile-count" id="result-count-mobile"></p>
+          <div class="list-panel" id="list-panel-mobile"></div>
+        </section>
+      </main>
+
+      <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+      <aside class="filter-sheet" id="filter-sheet" aria-hidden="true" hidden>
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <div class="sheet-header">
+          <h2>Filters</h2>
+          <button type="button" class="text-btn" id="reset-filters">Reset</button>
+        </div>
+        <div class="sheet-body" id="filter-body"></div>
+      </aside>
+
+      <div class="lightbox" id="lightbox" hidden>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close photo">
+          Close
+        </button>
+        <img id="lightbox-img" alt="" />
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
