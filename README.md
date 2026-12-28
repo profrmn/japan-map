@@ -1,6 +1,6 @@
 # Japan Map — Ramen, Curry, Cafes & Shops
 
-Mobile-first interactive map of **283** verified spots across Japan (ramen, curry, cafes, eats & izakaya, shopping).
+Mobile-first interactive map of **307** verified spots across Japan (ramen, curry, cafes, eats & izakaya, shopping).
 
 **Live:** [https://profrmn.github.io/japan-map/](https://profrmn.github.io/japan-map/)
 
