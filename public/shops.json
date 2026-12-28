@@ -3762,7 +3762,7 @@
   "dish": "",
   "dish5": "Oyadori (mature chicken) chukasoba, ¥930; hand-pulled aged noodles",
   "dishSaved": "",
-  "note": "Ebisu 5-shops article.",
+  "note": "Ebisu 5-shops article. Also featured in @japanfoodtravels' 'Ebisu food spots worth bookmarking' reel (DM, weekly sync 28 Dec 2026).",
   "yuiPosts": [],
   "faPosts": [
    {
@@ -3777,6 +3777,11 @@
     "url": "https://www.instagram.com/p/Dd4zLoXAFUA/",
     "dates": [],
     "author": "@5amramen"
+   },
+   {
+    "url": "https://www.instagram.com/p/DhPZ2XMz1qO/",
+    "dates": [],
+    "author": "@japanfoodtravels"
    }
   ],
   "tabelog": "https://tabelog.com/tokyo/A1303/A130302/13253970/",
@@ -3815,7 +3820,7 @@
   "dish": "",
   "dish5": "Miso ramen (5 misos + pork back fat) ¥1,000; kombu-sui miso tsukemen ¥1,600",
   "dishSaved": "",
-  "note": "Ebisu 5-shops article. TRY newcomer miso award.",
+  "note": "Ebisu 5-shops article. TRY newcomer miso award. Also featured in @japanfoodtravels' 'Ebisu food spots worth bookmarking' reel (DM, weekly sync 28 Dec 2026).",
   "yuiPosts": [],
   "faPosts": [
    {
@@ -3830,6 +3835,11 @@
     "url": "https://www.instagram.com/p/Dd4zLoXAFUA/",
     "dates": [],
     "author": "@5amramen"
+   },
+   {
+    "url": "https://www.instagram.com/p/DhPZ2XMz1qO/",
+    "dates": [],
+    "author": "@japanfoodtravels"
    }
   ],
   "tabelog": "https://tabelog.com/tokyo/A1303/A130302/13254802/",
@@ -13046,6 +13056,1072 @@
    "alt": "Geo Mobile 365 Plus1 Akiba",
    "credit": "Photo: Akihabara Images Warehouse blog",
    "source": "https://www.akibaimages.f5.si/2026/10/365-plus1.html"
+  }
+ },
+ {
+  "id": "dm_hamasei_mizonokuchi",
+  "category": "Ramen",
+  "ja": "濃厚煮干しそば 麺匠 濱星 溝の口店",
+  "en": "Mensho Hamaboshi Mizonokuchi (Noko Niboshi Soba)",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "saved_ramen",
+  "styles": [
+   "Niboshi",
+   "Tsukemen"
+  ],
+  "pref": "Kanagawa",
+  "area": "Mizonokuchi (溝の口), Takatsu-ku, Kawasaki",
+  "station": "Mizonokuchi Station, about 3 min walk (174 m)",
+  "address": "神奈川県川崎市高津区溝の口2-10-5-102",
+  "lat": 35.601223,
+  "lng": 139.610748,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Rich niboshi ramen & niboshi tsukemen",
+  "note": "Shared via DM from @hakaioperomi (weekly sync 28 Dec 2026). Rich niboshi (dried sardine) ramen specialist; closed Wednesdays. Tabelog name: 濃厚煮干しそば 麺匠 濱星 溝の口店 (メンショウ ハマボシ).",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhL5jOBiJH6/",
+    "dates": [],
+    "author": "@hakaioperomi"
+   }
+  ],
+  "tabelog": "https://tabelog.com/kanagawa/A1405/A140505/14064603/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), block-level point 神奈川県川崎市高津区溝口二丁目１０番 (GSI resolves 溝の口 to the 溝口 chome; ~190 m from Mizonokuchi Station, consistent with Tabelog's 174 m)",
+  "kanto": true,
+  "kyoto": false,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Mensho Hamaboshi Mizonokuchi (Noko Niboshi Soba)",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/kanagawa/A1405/A140505/14064603/"
+  }
+ },
+ {
+  "id": "dm_land_bageri",
+  "category": "Cafes",
+  "ja": "Land Bageri（ランド バゲリ）",
+  "en": "Land Bageri",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery",
+   "Cafe / Coffee"
+  ],
+  "pref": "Fukuoka",
+  "area": "Hakata-ekimae (博多駅前), Hakata Ward",
+  "station": "Hakata Station, about 4 min walk (312 m)",
+  "address": "福岡県福岡市博多区博多駅前3-24-3 明治公園店舗棟 1F",
+  "lat": 33.588821,
+  "lng": 130.417755,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Bakery & bread bistro inside Meiji Park",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Bakery & bread bistro supervised by the pain stock chef, inside Meiji Park in front of Hakata Station; opened 7 Aug 2026. Bakery hours 08:00–16:00, closed Mondays.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@land_bageri"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400101/40074566/",
+  "website": "https://www.land-bageri.com/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市博多区博多駅前三丁目２４番３号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Land Bageri",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400101/40074566/"
+  }
+ },
+ {
+  "id": "dm_dacomecca",
+  "category": "Cafes",
+  "ja": "DACOMECCA（ダコメッカ）",
+  "en": "Dacomecca",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery",
+   "Cafe / Coffee"
+  ],
+  "pref": "Fukuoka",
+  "area": "Hakata-ekimae (博多駅前), Hakata Ward",
+  "station": "Hakata Station (Hakata exit), about 3 min walk (323 m)",
+  "address": "福岡県福岡市博多区博多駅前4-14-1 1F",
+  "lat": 33.587479,
+  "lng": 130.419235,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Bakery & cafe near Hakata Station",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Popular bakery-cafe a few minutes from Hakata Station.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400101/40057205/",
+  "website": "https://dacomecca.com/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市博多区博多駅前四丁目１４番１号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Dacomecca",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400101/40057205/"
+  }
+ },
+ {
+  "id": "dm_cram_bakery_beppu",
+  "category": "Cafes",
+  "ja": "natural bakery cram（ナチュラルベーカリー クラム）",
+  "en": "Natural Bakery Cram",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery"
+  ],
+  "pref": "Oita",
+  "area": "Funakoji-machi (船小路町), Beppu",
+  "station": "Beppu-Daigaku Station, 1,289 m (per Tabelog); on Route 10 by the international ferry port",
+  "address": "大分県別府市船小路町3-30",
+  "lat": 33.30196,
+  "lng": 131.502045,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Danish pastries & bread from early morning",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Natural bakery on Route 10 in front of Beppu International Tourist Port; run by the Okura Kaki family. Opens 7:00 until sold out.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "https://tabelog.com/oita/A4402/A440202/44000926/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 大分県別府市船小路町３番３０号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Natural Bakery Cram",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/oita/A4402/A440202/44000926/"
+  }
+ },
+ {
+  "id": "dm_kosugi_bakery_aso",
+  "category": "Cafes",
+  "ja": "コスギリゾート Bakery & Cafe",
+  "en": "Kosugi Resort Bakery & Cafe",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery",
+   "Cafe / Coffee"
+  ],
+  "pref": "Kumamoto",
+  "area": "Otohime (乙姫), Aso",
+  "station": "Aso area (Kosugi Resort); car recommended",
+  "address": "熊本県阿蘇市乙姫2052",
+  "lat": 32.933857,
+  "lng": 131.04071,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Bakery & morning plates with Kumamoto-grown wheat",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Bakery & cafe inside Kosugi Resort in Aso; bread uses Kumamoto-grown wheat. Morning 7:30–11:00, lunch 11:00–14:30.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "",
+  "website": "https://www.kosugiresort.com/cafe/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 熊本県阿蘇市乙姫２０５２番地",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Kosugi Resort Bakery & Cafe",
+   "credit": "Photo: Kosugi Resort official",
+   "source": "https://www.kosugiresort.com/cafe/"
+  }
+ },
+ {
+  "id": "dm_salut_aoshima",
+  "category": "Cafes",
+  "ja": "salut!（サリュ!）",
+  "en": "Salut! Aoshima",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery"
+  ],
+  "pref": "Miyazaki",
+  "area": "Aoshima-nishi (青島西), Miyazaki City",
+  "station": "Aoshima Station, 266 m (per Tabelog)",
+  "address": "宮崎県宮崎市青島西2-5-6",
+  "lat": 31.800924,
+  "lng": 131.46434,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "French-trained baker's croissants & bread",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Bakery in Aoshima by a French-trained baker, known for croissants. Opens 7:30 until sold out; closed Sun–Tue.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "https://tabelog.com/miyazaki/A4501/A450101/45012704/",
+  "website": "https://salut-aoshima.com/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 宮崎県宮崎市青島西二丁目５番",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Salut! Aoshima",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/miyazaki/A4501/A450101/45012704/"
+  }
+ },
+ {
+  "id": "dm_mateno_coffee",
+  "category": "Cafes",
+  "ja": "MATENO COFFEE（マテノコーヒー）",
+  "en": "Mateno Coffee",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Cafe / Coffee"
+  ],
+  "pref": "Kagoshima",
+  "area": "Daikokucho (大黒町), Kagoshima City",
+  "station": "Central Kagoshima (Daikokucho)",
+  "address": "鹿児島県鹿児島市大黒町3-19",
+  "lat": 31.590151,
+  "lng": 130.558792,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Morning coffee, house-made sweets & beans",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Coffee shop in Daikokucho, Kagoshima; opens 7:00, closed Wednesdays. A second location is in Honmyocho.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "",
+  "website": "https://matenocoffee.com/pages/location",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 鹿児島県鹿児島市大黒町３番１９号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Mateno Coffee",
+   "credit": "Photo: MATENO COFFEE official",
+   "source": "https://matenocoffee.com/pages/location"
+  }
+ },
+ {
+  "id": "dm_nari_pain",
+  "category": "Cafes",
+  "ja": "ナリパン（nari pain）",
+  "en": "Nari Pain",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery"
+  ],
+  "pref": "Kagoshima",
+  "area": "Nishi-Mochida (西餅田), Aira",
+  "station": "Chosa Station, 1,665 m (per Tabelog)",
+  "address": "鹿児島県姶良市西餅田2021-3",
+  "lat": 31.734879,
+  "lng": 130.618179,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Bakery in Aira, Kagoshima",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Bakery in Aira City, Kagoshima Prefecture.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "https://tabelog.com/kagoshima/A4603/A460303/46013798/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 鹿児島県姶良市西餅田２０２１番地",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Nari Pain",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/kagoshima/A4603/A460303/46013798/"
+  }
+ },
+ {
+  "id": "dm_flour_water_kumamoto",
+  "category": "Cafes",
+  "ja": "フラワー アンド ウォーター 熊本下通店（flour + water）",
+  "en": "Flour + Water Kumamoto Shimotori",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Bakery",
+   "Cafe / Coffee"
+  ],
+  "pref": "Kumamoto",
+  "area": "Tetorihoncho / Shimotori (手取本町), Chuo Ward",
+  "station": "Torichosuji tram stop, about 1 min walk (67 m)",
+  "address": "熊本県熊本市中央区手取本町5-1 HAB@ 1F",
+  "lat": 32.802979,
+  "lng": 130.710022,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Bakery, pancakes & cafe",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Bakery-cafe on Shimotori in central Kumamoto.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "https://tabelog.com/kumamoto/A4301/A430101/43017006/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 熊本県熊本市中央区手取本町５番１号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Flour + Water Kumamoto Shimotori",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/kumamoto/A4301/A430101/43017006/"
+  }
+ },
+ {
+  "id": "dm_gluck_coffee_spot",
+  "category": "Cafes",
+  "ja": "グラック コーヒー スポット（Gluck Coffee Spot）",
+  "en": "Gluck Coffee Spot",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Cafe / Coffee"
+  ],
+  "pref": "Kumamoto",
+  "area": "Jotomachi / Kamitori (城東町), Chuo Ward",
+  "station": "Torichosuji tram stop, 302 m (per Tabelog)",
+  "address": "熊本県熊本市中央区城東町5-52",
+  "lat": 32.80584,
+  "lng": 130.710922,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Specialty coffee roaster off Kamitori",
+  "note": "Shared via DM from @dairyandcream / @land_bageri, '9 Morning Spots to try in Kyushu' (weekly sync 28 Dec 2026). Specialty coffee roaster just off the Kamitori arcade in central Kumamoto.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhSwc7WmE0N/",
+    "dates": [],
+    "author": "@dairyandcream"
+   }
+  ],
+  "tabelog": "https://tabelog.com/kumamoto/A4301/A430101/43012665/",
+  "website": "https://gluckcoffeespot.jp/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 熊本県熊本市中央区城東町５番５２号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Gluck Coffee Spot",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/kumamoto/A4301/A430101/43012665/"
+  }
+ },
+ {
+  "id": "dm_tcg_card_mixx_kyoto",
+  "category": "Shopping",
+  "ja": "TCG SHOP CARD MIXX KYOTO",
+  "en": "TCG Shop Card Mixx Kyoto",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "shopping",
+  "styles": [
+   "Trading Cards"
+  ],
+  "pref": "Kyoto",
+  "area": "Higashigawacho / Shinkyogoku (東側町), Nakagyo-ku",
+  "station": "Hankyu Kyoto-Kawaramachi Station Exit 9, about 3 min walk",
+  "address": "京都府京都市中京区新京極通蛸薬師下ル東側町520-1",
+  "lat": 35.005585,
+  "lng": 135.767029,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Pokémon & trading card boxes, singles, PSA & vintage; buyback",
+  "note": "Shared via DM from @anna_from_japan_, 'Where to buy Pokémon cards in Kyoto' (weekly sync 28 Dec 2026). Shown in the reel as 'Card Mix'; the shopfront reads 'TCG SHOP CARD MIXX KYOTO'. Open 11:00–20:00 per the shop's X account (@mixx_tcgshop).",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dg-BOB3AH8Y/",
+    "dates": [],
+    "author": "@anna_from_japan_"
+   }
+  ],
+  "tabelog": "",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 京都府京都市中京区東側町５２０番地 (full kyoto-style address only resolves to the Nakagyo-ku centroid, so the 東側町 banchi was queried; 513 and 520 share the same GSI point)",
+  "kanto": false,
+  "kyoto": true,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "TCG Shop Card Mixx Kyoto",
+   "credit": "Photo: frame from @anna_from_japan_ Instagram reel (via @prof_hman DM)",
+   "source": "https://www.instagram.com/p/Dg-BOB3AH8Y/"
+  }
+ },
+ {
+  "id": "dm_card_pro_kyoto",
+  "category": "Shopping",
+  "ja": "カードプロ 京都店",
+  "en": "Card Pro Kyoto",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "shopping",
+  "styles": [
+   "Trading Cards"
+  ],
+  "pref": "Kyoto",
+  "area": "Higashigawacho / Shinkyogoku (東側町), Nakagyo-ku",
+  "station": "Hankyu Kyoto-Kawaramachi Station, about 3 min walk",
+  "address": "京都府京都市中京区新京極通蛸薬師下ル東側町513",
+  "lat": 35.005585,
+  "lng": 135.767029,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Pokémon-focused TCG shop with oripa & 90-seat play space",
+  "note": "Shared via DM from @anna_from_japan_, 'Where to buy Pokémon cards in Kyoto' (weekly sync 28 Dec 2026). TCG shop on Shinkyogoku-dori, a few doors from Card Mixx. Weekdays 12:00–20:00, weekends/holidays 11:00–20:00.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dg-BOB3AH8Y/",
+    "dates": [],
+    "author": "@anna_from_japan_"
+   }
+  ],
+  "tabelog": "",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 京都府京都市中京区東側町５１３番地 (full kyoto-style address only resolves to the Nakagyo-ku centroid, so the 東側町 banchi was queried; 513 and 520 share the same GSI point)",
+  "kanto": false,
+  "kyoto": true,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Card Pro Kyoto",
+   "credit": "Photo: David Explores (david.my)",
+   "source": "https://david.my/card-pro-kyoto/"
+  }
+ },
+ {
+  "id": "dm_shimujo_shuri",
+  "category": "Eats & Izakaya",
+  "ja": "沖縄そばの店 しむじょう",
+  "en": "Okinawa Soba Shimujou",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Okinawa soba"
+  ],
+  "pref": "Okinawa",
+  "area": "Shuri Sueyoshicho (首里末吉町), Naha",
+  "station": "Shuri area, Naha (hilltop; bus or car)",
+  "address": "〒903-0801 沖縄県那覇市首里末吉町2-124",
+  "lat": 26.23065,
+  "lng": 127.71154,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Okinawa soba with sanmai-niku in a red-tile kominka",
+  "note": "Shared via DM from @achifood (weekly sync 28 Dec 2026). Okinawa soba shop in a 150+ year old Ryukyu kominka (registered tangible cultural property) on a hill in Shuri; tatami seating. 11:00–15:00 until sold out, closed Tue & Wed.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DewU6K0KPgL/",
+    "dates": [],
+    "author": "@achifood"
+   }
+  ],
+  "tabelog": "",
+  "website": "https://www.okinawastory.jp/gourmet/600011799",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 沖縄県那覇市首里末吉町二丁目１２４番地",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Okinawa Soba Shimujou",
+   "credit": "Photo: Okinawa Story (okinawastory.jp)",
+   "source": "https://www.okinawastory.jp/gourmet/600011799"
+  }
+ },
+ {
+  "id": "dm_cotoshiro",
+  "category": "Eats & Izakaya",
+  "ja": "殊代（cotoshiro）",
+  "en": "Cotoshiro",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Breakfast",
+   "Japanese"
+  ],
+  "pref": "Fukuoka",
+  "area": "Daimyo (大名), Chuo Ward",
+  "station": "Akasaka Station, about 5 min walk (195 m)",
+  "address": "福岡県福岡市中央区大名2-2-42 ハビタス21大名 6F",
+  "lat": 33.588161,
+  "lng": 130.39238,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Reservation-only Japanese breakfast",
+  "note": "Shared via DM from @monthly_jp / @tabelog_japanbylocals, 'Top 4 breakfasts in Fukuoka' (all require reservation) (weekly sync 28 Dec 2026). Tea, meal & sake restaurant on the 6F of Habitas 21 Daimyo, known for its breakfast.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dev6yhxx82E/",
+    "dates": [],
+    "author": "@monthly_jp"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400104/40065688/",
+  "website": "https://www.cotoshiro.com/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市中央区大名二丁目２番４２号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Cotoshiro",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400104/40065688/"
+  }
+ },
+ {
+  "id": "dm_jugyo_jusshoku",
+  "category": "Eats & Izakaya",
+  "ja": "十魚十色（じゅうぎょじゅっしょく）",
+  "en": "Jugyo Jusshoku",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Breakfast",
+   "Izakaya / Seafood"
+  ],
+  "pref": "Fukuoka",
+  "area": "Watanabe-dori (渡辺通), Chuo Ward",
+  "station": "Yakuin / Watanabe-dori area",
+  "address": "福岡県福岡市中央区渡辺通2-2-1 西村ビル 1F",
+  "lat": 33.582062,
+  "lng": 130.40451,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Breakfast & lunch set with clay-pot rice and local fish",
+  "note": "Shared via DM from @monthly_jp / @tabelog_japanbylocals, 'Top 4 breakfasts in Fukuoka' (all require reservation) (weekly sync 28 Dec 2026). Fish restaurant near Yakuin serving breakfast from 7:00 (clay-pot rice and local fish set).",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dev6yhxx82E/",
+    "dates": [],
+    "author": "@monthly_jp"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400104/40067653/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市中央区渡辺通二丁目２番１号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Jugyo Jusshoku",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400104/40067653/"
+  }
+ },
+ {
+  "id": "dm_yamaya_sohonten_zen",
+  "category": "Eats & Izakaya",
+  "ja": "やまや総本店 膳",
+  "en": "Yamaya Sohonten Zen",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Breakfast",
+   "Japanese"
+  ],
+  "pref": "Fukuoka",
+  "area": "Shirokane (白金), Chuo Ward",
+  "station": "Watanabe-dori / Yakuin stations, about 7 min walk",
+  "address": "福岡県福岡市中央区白金1-5-5",
+  "lat": 33.580147,
+  "lng": 130.40538,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Breakfast with freshly made mentaiko & clay-pot rice",
+  "note": "Shared via DM from @monthly_jp / @tabelog_japanbylocals, 'Top 4 breakfasts in Fukuoka' (all require reservation) (weekly sync 28 Dec 2026). Flagship restaurant of mentaiko maker Yamaya; breakfast 7:30–11:00 (L.O. 10:00), dinner 18:00–23:00.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dev6yhxx82E/",
+    "dates": [],
+    "author": "@monthly_jp"
+   }
+  ],
+  "tabelog": "",
+  "website": "https://restaurant-yamaya.com/brand/yamaya-sohonten/restaurant/zen",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市中央区白金一丁目５番５号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Yamaya Sohonten Zen",
+   "credit": "Photo: Yamaya official restaurant site",
+   "source": "https://restaurant-yamaya.com/brand/yamaya-sohonten/restaurant/zen"
+  }
+ },
+ {
+  "id": "dm_robata_itookashi",
+  "category": "Eats & Izakaya",
+  "ja": "炉端ノいとおかし",
+  "en": "Robata no Itookashi",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Breakfast",
+   "Japanese"
+  ],
+  "pref": "Fukuoka",
+  "area": "Ropponmatsu (六本松), Chuo Ward",
+  "station": "Ropponmatsu Station, about 5 min walk (193 m)",
+  "address": "福岡県福岡市中央区六本松2-3-13",
+  "lat": 33.578838,
+  "lng": 130.378342,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Robata-grilled breakfast (thick salmon)",
+  "note": "Shared via DM from @monthly_jp / @tabelog_japanbylocals, 'Top 4 breakfasts in Fukuoka' (all require reservation) (weekly sync 28 Dec 2026). Breakfast-only since June 2025, 08:00–14:00; closed Sundays & holidays.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dev6yhxx82E/",
+    "dates": [],
+    "author": "@monthly_jp"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400105/40066948/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市中央区六本松二丁目３番１３号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Robata no Itookashi",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400105/40066948/"
+  }
+ },
+ {
+  "id": "dm_tomita_matsudo",
+  "category": "Ramen",
+  "ja": "中華蕎麦 とみ田",
+  "en": "Chuka Soba Tomita",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "saved_ramen",
+  "styles": [
+   "Tsukemen"
+  ],
+  "pref": "Chiba",
+  "area": "Matsudo (松戸), Matsudo",
+  "station": "Matsudo Station, about 5 min walk",
+  "address": "千葉県松戸市松戸1339 高橋ビル1F",
+  "lat": 35.781601,
+  "lng": 139.901077,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Tsukemen",
+  "note": "Shared via DM from @marnslist tsukemen ranking, Tokyo & Osaka (weekly sync 28 Dec 2026). Scored 7/10 in the reel. Famous tsukemen shop; 11:00–15:00 until sold out, closed Wednesdays.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhckBCCxtlG/",
+    "dates": [],
+    "author": "@marnslist"
+   }
+  ],
+  "tabelog": "",
+  "website": "https://www.tomita-cocoro.jp/store/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 千葉県松戸市松戸１３３９番地",
+  "kanto": true,
+  "kyoto": false,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Chuka Soba Tomita",
+   "credit": "Photo: 中華蕎麦とみ田 official",
+   "source": "https://www.tomita-cocoro.jp/store/"
+  }
+ },
+ {
+  "id": "dm_fishtons_osaka",
+  "category": "Ramen",
+  "ja": "いかれたヌードル フィッシュトンズ",
+  "en": "Ikareta Noodle Fishtons",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "saved_ramen",
+  "styles": [
+   "Tsukemen"
+  ],
+  "pref": "Osaka",
+  "area": "Shinmachi (新町), Nishi Ward",
+  "station": "Nishiohashi Station Exit 2, about 2 min walk (153 m)",
+  "address": "大阪府大阪市西区新町1-25-18 レナジア新町ビル 1F",
+  "lat": 34.676296,
+  "lng": 135.495071,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Tsukemen",
+  "note": "Shared via DM from @marnslist tsukemen ranking, Tokyo & Osaka (weekly sync 28 Dec 2026). Scored 10/10 in the reel. Tsukemen, ramen & soupless tantanmen.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhckBCCxtlG/",
+    "dates": [],
+    "author": "@marnslist"
+   }
+  ],
+  "tabelog": "https://tabelog.com/osaka/A2701/A270201/27101904/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 大阪府大阪市西区新町一丁目２５番１８号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Ikareta Noodle Fishtons",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/osaka/A2701/A270201/27101904/"
+  }
+ },
+ {
+  "id": "dm_kurasu_ebisugawa",
+  "category": "Cafes",
+  "ja": "クラス エビスガワ（Kurasu Ebisugawa）",
+  "en": "Kurasu Ebisugawa",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Cafe / Coffee"
+  ],
+  "pref": "Kyoto",
+  "area": "Yamanakacho / Ebisugawa (山中町), Nakagyo-ku",
+  "station": "Marutamachi Station, 304 m (per Tabelog)",
+  "address": "京都府京都市中京区夷川通東洞院東入山中町551",
+  "lat": 35.01482,
+  "lng": 135.762009,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Specialty coffee & brewing gear",
+  "note": "Shared via DM from @lifewitheunie (weekly sync 28 Dec 2026). Kyoto coffee shop of the Kurasu brand on Ebisugawa-dori.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/Dhd6g1YpThH/",
+    "dates": [],
+    "author": "@lifewitheunie"
+   }
+  ],
+  "tabelog": "https://tabelog.com/kyoto/A2601/A260202/26034459/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 京都府京都市中京区山中町５５１番地",
+  "kanto": false,
+  "kyoto": true,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Kurasu Ebisugawa",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/kyoto/A2601/A260202/26034459/"
+  }
+ },
+ {
+  "id": "dm_ebisu_yokocho",
+  "category": "Eats & Izakaya",
+  "ja": "恵比寿横丁",
+  "en": "Ebisu Yokocho",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Izakaya / Food alley"
+  ],
+  "pref": "Tokyo",
+  "area": "Ebisu (恵比寿), Shibuya Ward",
+  "station": "JR Ebisu Station West Exit, about 3 min walk",
+  "address": "〒150-0013 東京都渋谷区恵比寿1-7-4",
+  "lat": 35.648041,
+  "lng": 139.710907,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Retro food alley with izakaya, sushi & yokocho bars",
+  "note": "Shared via DM from @japanfoodtravels, 'Ebisu food spots worth bookmarking' (weekly sync 28 Dec 2026). Indoor alley of small bars and eateries near Ebisu Station.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhPZ2XMz1qO/",
+    "dates": [],
+    "author": "@japanfoodtravels"
+   }
+  ],
+  "tabelog": "",
+  "website": "https://ebisu-yokocho.com/",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 東京都渋谷区恵比寿一丁目７番４号",
+  "kanto": true,
+  "kyoto": false,
+  "kyushu": false,
+  "caveat": "",
+  "photo": {
+   "alt": "Ebisu Yokocho",
+   "credit": "Photo: GOOD LUCK TRIP",
+   "source": "https://www.gltjp.com/ja/directory/item/14105/"
+  }
+ },
+ {
+  "id": "dm_nikuzushi_ebisu_yokocho",
+  "category": "Eats & Izakaya",
+  "ja": "恵比寿横丁 肉寿司",
+  "en": "Ebisu Yokocho Nikuzushi",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Izakaya / Seafood"
+  ],
+  "pref": "Tokyo",
+  "area": "Ebisu (恵比寿), Shibuya Ward",
+  "station": "JR Ebisu Station West Exit, about 3 min walk (187 m)",
+  "address": "東京都渋谷区恵比寿1-7-4 第一協栄ビル1F（恵比寿横丁内）",
+  "lat": 35.648041,
+  "lng": 139.710907,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Meat sushi (nikuzushi) & meat dishes",
+  "note": "Shared via DM from @japanfoodtravels, 'Ebisu food spots worth bookmarking' (weekly sync 28 Dec 2026). Meat-sushi stall inside Ebisu Yokocho.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DhPZ2XMz1qO/",
+    "dates": [],
+    "author": "@japanfoodtravels"
+   }
+  ],
+  "tabelog": "https://tabelog.com/tokyo/A1303/A130302/13109981/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 東京都渋谷区恵比寿一丁目７番４号",
+  "kanto": true,
+  "kyoto": false,
+  "kyushu": false,
+  "caveat": "Tabelog currently lists this shop as on hold (掲載保留) because its operating status could not be confirmed; check before visiting.",
+  "photo": {
+   "alt": "Ebisu Yokocho Nikuzushi",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/tokyo/A1303/A130302/13109981/"
+  }
+ },
+ {
+  "id": "dm_wagashi_ensa",
+  "category": "Cafes",
+  "ja": "和がし圓左",
+  "en": "Wagashi Ensa",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "cafe",
+  "styles": [
+   "Sweets / Chocolate",
+   "Cafe / Coffee"
+  ],
+  "pref": "Fukuoka",
+  "area": "Shirokane / Yakuin (白金), Chuo Ward",
+  "station": "Yakuin Station, about 6 min walk (447 m)",
+  "address": "福岡県福岡市中央区白金1-12-24 Pt.1224",
+  "lat": 33.578682,
+  "lng": 130.40416,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Wagashi sweets, set meals & cafe",
+  "note": "Shared via DM from @otoku_gourmet_fuk, Fukuoka lunch spots (weekly sync 28 Dec 2026). Wagashi (Japanese sweets) shop that also serves set meals.",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DguTI0sPJLw/",
+    "dates": [],
+    "author": "@otoku_gourmet_fuk"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400104/40044312/",
+  "website": "",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市中央区白金一丁目１２番２４号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "Wagashi Ensa",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400104/40044312/"
+  }
+ },
+ {
+  "id": "dm_f_concept_haruyoshi",
+  "category": "Eats & Izakaya",
+  "ja": "°F/CONCEPT",
+  "en": "°F/CONCEPT",
+  "sources": [
+   "Saved & DMs (@prof.rmn)"
+  ],
+  "pin": "eats",
+  "styles": [
+   "Izakaya / Seafood"
+  ],
+  "pref": "Fukuoka",
+  "area": "Haruyoshi (春吉), Chuo Ward",
+  "station": "Watanabe-dori Station, about 5 min walk (336 m)",
+  "address": "福岡県福岡市中央区春吉1-4-7",
+  "lat": 33.583351,
+  "lng": 130.408173,
+  "dish": "",
+  "dish5": "",
+  "dishSaved": "Seafood, sushi & izakaya",
+  "note": "Shared via DM from @otoku_gourmet_fuk, Fukuoka lunch spots (weekly sync 28 Dec 2026). Seafood / sushi izakaya in Haruyoshi (formerly ツンノーデ).",
+  "yuiPosts": [],
+  "faPosts": [],
+  "savedPosts": [
+   {
+    "url": "https://www.instagram.com/p/DguTI0sPJLw/",
+    "dates": [],
+    "author": "@otoku_gourmet_fuk"
+   }
+  ],
+  "tabelog": "https://tabelog.com/fukuoka/A4001/A400103/40048774/",
+  "website": "https://fconcept2020.wixsite.com/website",
+  "addressSource": "Web-verified address; GSI address geocoder (msearch.gsi.go.jp), 福岡県福岡市中央区春吉一丁目４番７号",
+  "kanto": false,
+  "kyoto": false,
+  "kyushu": true,
+  "caveat": "",
+  "photo": {
+   "alt": "°F/CONCEPT",
+   "credit": "Photo: Tabelog",
+   "source": "https://tabelog.com/fukuoka/A4001/A400103/40048774/"
   }
  }
 ]
